@@ -72,3 +72,21 @@ ManorLords/Content/ManorLords/VAMP/SkeletalMeshes/Human/MGGN_Helmet_HairShortA/M
 
 ![](https://i.imgur.com/51ODAPO.png)
 
+# MGGN_helmet_hoodDown
+
+ManorLords/Content/ManorLords/VAMP/SkeletalMeshes/Human/MGGN_Helmet_HoodDown/MGGN_helmet_hoodDown
+
+![](https://i.imgur.com/EQ4Ults.png)
+
+# MGGN_helmet_hoodDown_Puff
+
+ManorLords/Content/ManorLords/VAMP/SkeletalMeshes/Human/MGGN_Helmet_HoodDown/MGGN_helmet_hoodDown_Puff
+
+![](https://i.imgur.com/PmwGF0h.png)
+
+# MGGN_Helmet_HoodedHidjab
+
+ManorLords/Content/ManorLords/VAMP/SkeletalMeshes/Human/MGGN_Helmet_HoodedVeil/MGGN_Helmet_HoodedHidjab
+
+![](https://i.imgur.com/qO9x5qz.png)
+
