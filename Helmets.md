@@ -90,3 +90,15 @@ ManorLords/Content/ManorLords/VAMP/SkeletalMeshes/Human/MGGN_Helmet_HoodedVeil/M
 
 ![](https://i.imgur.com/qO9x5qz.png)
 
+# MGGN_helmet_hoodUp
+
+ManorLords/Content/ManorLords/VAMP/SkeletalMeshes/Human/MGGN_Helmet_HoodUp/MGGN_helmet_hoodUp
+
+![](https://i.imgur.com/DNDfASD.png)
+
+# MGGN_helmet_hoodUp_Puff
+
+ManorLords/Content/ManorLords/VAMP/SkeletalMeshes/Human/MGGN_Helmet_HoodUp/MGGN_helmet_hoodUp_Puff
+
+![](https://i.imgur.com/Qpi2kBT.png)
+
